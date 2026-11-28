@@ -38,7 +38,7 @@ python manage.py runserver
 
 ## Deploy to GitHub Pages
 
-`.github/workflows/pages.yml` builds a static copy of the site on every push to `main` and publishes it to https://isayaeli.github.io/isaya.com/. In that build the contact form posts to [Formspree](https://formspree.io) instead of Django.
+`.github/workflows/pages.yml` builds a static copy of the site on every push to `main` and publishes it to https://isayaeli.github.io/. In that build the contact form posts to [Formspree](https://formspree.io) instead of Django.
 
 One-time setup:
 
